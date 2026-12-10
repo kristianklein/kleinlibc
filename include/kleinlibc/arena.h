@@ -34,13 +34,13 @@ void arena_init(arena_t *handle, void *buffer, size_t buffer_size);
 bool arena_set_alignment(arena_t *handle, size_t bytes); // alignment must be a power of 2
 
 /**
- * @brief Allocated a number of bytes
+ * @brief Allocate a number of bytes
  * 
  * @param handle Pointer to the arena handle
  * @param size Number of bytes to allocate
  * @return void* Pointer to the allocated memory. NULL if memory could not be allocated.
  */
-void *arena_alloc(arena_t *handle, size_t size);
+void* arena_alloc(arena_t *handle, size_t size);
 
 /**
  * @brief Free all memory from the arena, allowing it to be reused immediately
