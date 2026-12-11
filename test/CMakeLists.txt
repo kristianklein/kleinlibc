@@ -7,6 +7,7 @@ set(TEST_SOURCES
     poll_timer_test.cpp
     arena_test.cpp
     cobs_test.cpp
+    checksum_test.cpp
 )
 
 target_sources(kleinlibc_test PRIVATE ${TEST_SOURCES})

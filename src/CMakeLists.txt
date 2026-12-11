@@ -11,6 +11,7 @@ set(KLEINLIBC_SOURCES
     smoothing_filter.c
     arena.c
     cobs.c
+    checksum.c
 )
 
 target_sources(kleinlibc PRIVATE ${KLEINLIBC_SOURCES})
